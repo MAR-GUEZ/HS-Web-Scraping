@@ -1,0 +1,6 @@
+# Python dependencies for HS Web Scraping project
+# Add your project dependencies here, for example:
+requests==2.31.0
+beautifulsoup4==4.12.2
+pandas==2.0.3
+numpy==1.24.3 
